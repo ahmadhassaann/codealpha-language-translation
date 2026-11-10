@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Language Translation Tool</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Language Translation Tool</h1>
+    <p class="intro">Translate text between 15 languages with Google Cloud Translation.</p>
+    <form>
+      <div class="panels">
+        <section>
+          <label for="source">Source language</label>
+          <select id="source"></select>
+          <label for="input">Text to translate</label>
+          <textarea id="input" placeholder="Enter text here" dir="auto" maxlength="5000" required></textarea>
+          <span id="count">0 / 5,000</span>
+        </section>
+        <section>
+          <label for="target">Target language</label>
+          <select id="target"></select>
+          <label for="output">Translation</label>
+          <textarea id="output" dir="auto" placeholder="Your translation will appear here" readonly></textarea>
+          <button type="button" id="copy" disabled>Copy translation</button>
+        </section>
+      </div>
+      <div class="actions">
+        <button type="submit" id="translate">Translate</button>
+        <p id="status" role="status"></p>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
